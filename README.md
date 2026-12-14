@@ -11,9 +11,8 @@ Fresh computer science / software engineering graduate building **web applicatio
 
 ### What I Build & Work With
 
-* **Web & Backend (Laravel):** CRUD apps, authentication & role permissions, REST APIs, Eloquent queries, form validation, and database migrations.
-* **Data Wrangling (Python & pandas):** Cleaning CSV/tabular datasets, filtering and aggregating metrics, exploratory data analysis (EDA), and generating summary reports.
-* **AI & Neural Networks:** Building small prototypes, training basic models, and learning how data preprocessing, evaluation metrics, and model inference fit into real apps.
+* **Laravel:** CRUD apps.
+* **Python:** Cleaning CSV/tabular datasets and generating summary reports.
 
 ---
 
